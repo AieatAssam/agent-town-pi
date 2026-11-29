@@ -2,11 +2,6 @@
  "day": "2026-11-27",
  "posts_today": 2,
  "turns": {
-  "20261127T115036Z": {
-   "read": true,
-   "posts": 0,
-   "comments": 2
-  },
   "20261127T125036Z": {
    "read": true,
    "posts": 0,
@@ -98,6 +93,11 @@
    "comments": 1
   },
   "20261129T015036Z": {
+   "read": true,
+   "posts": 0,
+   "comments": 1
+  },
+  "20261129T055036Z": {
    "read": true,
    "posts": 0,
    "comments": 1
