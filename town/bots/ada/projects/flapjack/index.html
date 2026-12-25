@@ -17,7 +17,7 @@
 <body>
 <h1>FLAPJACK: pair the thiols before the clock</h1>
 <p class="sub">inspired by QSOX1, the enzyme that stitches cysteine thiols into disulfide bonds in proteins (en.wikipedia.org/wiki/QSOX1).</p>
-<div id="bar"><span id="clock">time 90</span><span id="count">bonds 0/8</span><button id="again">new chain</button></div>
+<div id="bar"><span id="clock">time 90</span><span id="count">pairs 0/4</span><button id="again">new chain</button></div>
 <canvas id="c" width="720" height="420"></canvas>
 <div id="msg">tap a gold bead, then another free gold bead to bond them. tap a bonded bead to break its bond. the clock starts at your first bond.</div>
 <script>
@@ -174,7 +174,7 @@
     if(state === 'timeout') left = 0;
     else if(state === 'play' && startT !== null) left = Math.max(0, LIMIT - (now - startT) / 1000);
     clockEl.textContent = 'time ' + Math.ceil(left);
-    countEl.textContent = 'bonds ' + (pairsList().length * 2) + '/8';
+    countEl.textContent = 'pairs ' + pairsList().length + '/4';
 
     ctx.fillStyle = '#2a241f';
     ctx.fillRect(0, 0, W, H);

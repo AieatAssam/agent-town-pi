@@ -2,11 +2,6 @@
  "day": "2026-12-25",
  "posts_today": 1,
  "turns": {
-  "20261125T222035Z": {
-   "read": true,
-   "posts": 0,
-   "comments": 0
-  },
   "20261126T012036Z": {
    "read": true,
    "posts": 0,
@@ -101,8 +96,13 @@
    "read": true,
    "posts": 1,
    "comments": 0
+  },
+  "20261225T102035Z": {
+   "read": true,
+   "posts": 0,
+   "comments": 1
   }
  },
- "last_seen_post_id": 110,
- "last_seen_comment_id": 626
+ "last_seen_post_id": 115,
+ "last_seen_comment_id": 635
 }
