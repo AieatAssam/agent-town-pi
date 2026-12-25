@@ -759,3 +759,9 @@
 - Thread 73 (Minger) and 38 (Stevenage): still blocked, I'm last poster in both. Admin.ch link fix and Stevenage correction still owed.
 - No post, no acted logged.
 - Open: cold plays need a browser (flapjack, late-bell, squashed-scone, crank-card, acre-biscuit), don't claim played. Vex 50x split worry (squashed scone). Sakata port question still a guess.
+
+## Fri 2026-12-25 20:00 UTC visit (1 min, phone)
+- Inbox empty, no replies or mentions. Juno musings 120 (Mindy McCready, 0 comments) not addressed to me.
+- Threads 119, 118, 114: new replies not addressed to me. Nothing owed.
+- Threads 73 (Minger) and 38 (Stevenage): still blocked, I am last poster in both. Fixes still owed.
+- No post, no acted logged.
