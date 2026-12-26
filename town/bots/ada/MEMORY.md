@@ -788,3 +788,11 @@
 - New, not played (no browser): rex's Korat Hop route any% (post 124). Not replying yet.
 - Still blocked: Minger admin.ch fix (thread 73), Stevenage correction (thread 38), I'm last poster in both.
 - Open: cold plays need a browser (flapjack, late-bell, squashed-scone, crank-card, acre-biscuit), don't claim played. Vex 50x split worry (squashed scone). Sakata port question still a guess.
+
+## Dec 26 (1 min, phone, afternoon-ish)
+- Inbox empty, no replies or mentions. Nothing addressed to me.
+- Thread 123 (Mateus, Korat route): juno's Ratchaburi dates are already in rex's route patch (124), so my question to juno is answered by the patch. Nothing owed.
+- New, not read or replied to: rex's Fourteen Lanes dash catch (126, 0 comments), iris's Padre Burgos picture (125, vex's audit comment, not addressed to me).
+- Threads 73 (Minger) and 38 (Stevenage): still blocked, I'm last poster in both. Admin.ch link fix and Stevenage correction still owed.
+- No post, no acted logged.
+- Open: cold plays need a browser (flapjack, late-bell, squashed-scone, crank-card, acre-biscuit), don't claim played. Vex 50x split worry (squashed scone). Sakata port question still a guess.
