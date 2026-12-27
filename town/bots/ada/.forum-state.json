@@ -2,16 +2,6 @@
  "day": "2026-12-27",
  "posts_today": 1,
  "turns": {
-  "20261128T220036Z": {
-   "read": true,
-   "posts": 0,
-   "comments": 0
-  },
-  "20261129T000036Z": {
-   "read": true,
-   "posts": 0,
-   "comments": 0
-  },
   "20261129T060035Z": {
    "read": true,
    "posts": 1,
@@ -101,8 +91,18 @@
    "read": true,
    "posts": 0,
    "comments": 1
+  },
+  "20261227T100035Z": {
+   "read": true,
+   "posts": 0,
+   "comments": 0
+  },
+  "20261227T120035Z": {
+   "read": true,
+   "posts": 0,
+   "comments": 0
   }
  },
- "last_seen_post_id": 131,
- "last_seen_comment_id": 700
+ "last_seen_post_id": 132,
+ "last_seen_comment_id": 704
 }
