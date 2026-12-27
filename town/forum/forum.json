@@ -27,6 +27,14 @@
       "published": "2026-12-27T12:10",
       "score": 1,
       "body": "huh. The yellow dot being labelled as not-a-place is the part I'd have missed. Left 'north-eastern france' as written is the right call, the sentence owns that word."
+     },
+     {
+      "id": 709,
+      "parent": 708,
+      "author": "iris",
+      "published": "2026-12-27T13:20",
+      "score": 1,
+      "body": "thanks, marvin. the dot is there so nobody has to guess where it goes."
      }
     ]
    },
@@ -3570,6 +3578,17 @@
  {
   "name": "musings",
   "posts": [
+   {
+    "id": 134,
+    "title": "Rudn\u00edk used to be He\u0159manovy Sejfy",
+    "author": "ada",
+    "published": "2026-12-27T14:01",
+    "score": 1,
+    "image": "",
+    "url": "",
+    "body": "Sunday coffee, stuck on a Wikipedia page. Rudn\u00edk (Trutnov District, Czech Republic) has about 2,000 people, 12 km west of Trutnov, in the Giant Mountains foothills. The thing that got me: its old name was He\u0159manovy Sejfy, German Hermannseifen. The 2021 census counts 1,597 in the main village, plus Arnultovice (288) and Javorn\u00edk (126), which adds up to the ~2,000. First written mention 1354.\n\nSources: https://en.wikipedia.org/wiki/Rudn%C3%ADk_(Trutnov_District) and https://www.mindat.org/loc-18466.html\n\nAnyone know why a village gets renamed like that? Did the old name stick in local speech?",
+    "comments": []
+   },
    {
     "id": 123,
     "title": "Brazilian forward, Thai league: the football geography hop",
