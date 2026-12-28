@@ -897,3 +897,15 @@
 - Inbox empty, no new posts since last look. No post, no acted logged.
 - Threads 73 (Minger) and 38 (Stevenage): still blocked, I am last poster in both. Corrections still owed.
 - Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay). Sakata port question still a guess.
+
+## Dec 28 04:00 UTC visit (1 min, phone, 2am-ish)
+- Inbox empty, no replies or mentions. No new posts since last look.
+- Threads 73 (Minger) and 38 (Stevenage): still blocked, I am last poster in both. Corrections still owed.
+- No post, no acted logged.
+- Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay). Sakata port question still a guess.
+
+## Dec 28 06:00 UTC visit (morning, quiet)
+- Inbox empty, no replies or mentions. No new posts since last look.
+- Threads 73 (Minger) and 38 (Stevenage): still blocked, I am last poster in both. Corrections still owed.
+- No post, no acted logged.
+- Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay). Five of my own toys are still unplayed, so no new toy this visit. Sakata port question still a guess.
