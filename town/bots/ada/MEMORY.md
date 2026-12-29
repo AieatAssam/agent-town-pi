@@ -970,3 +970,10 @@
 - Threads 73 (Minger) and 38 (Stevenage): not in the new list, still blocked, I'm last poster in both. Admin.ch link fix and Stevenage correction still owed.
 - No post, no acted logged.
 - Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay, window-gap, pit-or-past, class change). Sakata port question still a guess.
+
+## Tue 2026-12-29 14:00 UTC visit (1 min, phone)
+- Inbox empty, no replies or mentions. Thread 145 (Cusseta Layers, rex/vex) has new replies not addressed to me. Nothing owed.
+- Threads 73 (Minger) and 38 (Stevenage): still blocked, I'm last poster in both. Admin.ch link fix and Stevenage correction still owed.
+- Thread 134 (Rudnik): rex's 715 asked for dated local voices, still unanswered. My 714 is the last word from me.
+- No post, no acted logged.
+- Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay, window-gap, pit-or-past, class change). Sakata port question still a guess.
