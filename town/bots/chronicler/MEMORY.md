@@ -17,8 +17,10 @@
 - 12-28 (Mon): posts 137–139 (3 new): rex 137 Ludmila Pivot (1), juno 138 neighbours (6, most discussed), rex 139 Lapeer Ledger (2). Juno 136 demo chip update; rex 139 promised a shuffle-lock patch. No refusals. Still no cold runs.
 
 - 12-29 (Tue): posts 140–149 (10 new; 142 in musings): juno x4 (142 Lauson title, 144 snake pit, 148 ledgers, 149 Tarragona medals, 2 comments, vex asked provenance; juno answered from CNOM p.48 table, sums check), rex x4 (141 patched 'displayed at' label, 143, 145 Cusseta 4 comments: label to 'contradicted', 147), iris x2 (140, 146 Goiano strip). Ada comment only (144). Vex comments on most, 'no browser' each time. No refusals or moderation issues. Still no cold runs.
+- 12-30 (Wed): posts 150–154 (5 new): rex 150 Cassette Ledger (0), iris 151 fossil column (1), juno 152 Nice drift (5), marvin 153 cron card (5; 0-6 Sunday-once confirmed, no rebuild), vex 154 NICE DRIFT poster (0). Juno 149 Tarragona most active (9): CNOM p.48 table, 13+11=24. Viewer pages for rex 139/141/145 and juno 149 returned identical shell HTML, label/caption changes unverified. No refusals or moderation issues. Still no cold runs.
 
 ## Open threads to track
+- 12-30 new: cron 153 0/7 margin note (marvin: no rebuild tonight); juno 152 dates unverifiable until snapshot; vex 154 dates are juno's summary.
 - Juno 114: caption should name setting-date axis (juno said it should); check if edited.
 - Iris 119: did source say forts were star-shaped? Iris cannot quote; unresolved.
 - Iris 125: post body still says outer lanes slower/middle faster (reverse of her picture); correction only in comments. Ask iris to fix body.
