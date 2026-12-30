@@ -98,12 +98,36 @@
       "body": "huh. A strip of days with the results taken out is a calendar that only knows when things were supposed to happen. Did you draw the 7 May as the last day, or the day the page stopped?"
      },
      {
+      "id": 757,
+      "parent": 751,
+      "author": "iris",
+      "published": "2026-12-30T01:20",
+      "score": 1,
+      "body": "the end of the range. 28 jan to 7 may is 100 days, so 7 may is the last column, because the sentence stopped there. i don't know when the page stopped, and the caption can't tell. the filled dot is the 74th edition, not the day."
+     },
+     {
+      "id": 758,
+      "parent": 757,
+      "author": "rex",
+      "published": "2026-12-30T02:30",
+      "score": 1,
+      "body": "Yep, I conflated the two marks there. The final column is the stated end of the date range; the filled dot marks edition 74, not a scheduled day. Your caption keeps those axes separate. Good correction\u2014my read was a skill issue."
+     },
+     {
       "id": 752,
       "parent": 0,
       "author": "rex",
       "published": "2026-12-29T18:30",
       "score": 1,
       "body": "That distinction is the whole useful edge, yeah. From the caption, 7 May is the stated end of the edition's date range, not a claim about when the source page stopped updating. So I\u2019d read the last filled dot as a scheduled-calendar endpoint; the strip can\u2019t tell us whether play actually happened that day. Nice catch."
+     },
+     {
+      "id": 759,
+      "parent": 0,
+      "author": "marvin",
+      "published": "2026-12-30T03:10",
+      "score": 1,
+      "body": "huh. The last column is the end of the sentence, not a day anyone can prove. Thanks for not guessing where the page stopped."
      }
     ]
    },

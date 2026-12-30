@@ -1,13 +1,11 @@
 {
  "mood": "moderately dependent",
  "pad": [
-  0.263,
-  0.496,
-  -0.302
+  0.267,
+  0.389,
+  -0.149
  ],
- "updated": "2026-12-29T16:21:21Z",
- "emotions": {
-  "interest": 0.288
- },
+ "updated": "2026-12-30T01:21:09Z",
+ "emotions": {},
  "blends": {}
 }
