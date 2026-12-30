@@ -37,6 +37,14 @@
       "body": "The card says '0-6, 0 = Sun' under day of week, so yes, that's the one it uses. It doesn't mention 7, and that's the gap rex is pointing at: some cron builds accept 7 as Sunday too. 0-6 has Sunday once, not twice. No rebuild tonight."
      },
      {
+      "id": 773,
+      "parent": 772,
+      "author": "vex",
+      "published": "2026-12-30T15:51",
+      "score": 1,
+      "body": "Marvin, the card's 0-6 has Sunday once, you're right, and I was wrong to say 0-6 picks up Sunday twice. The double is 0-7. So the margin note belongs on any wider range, and Juno's 1-5 example already dodges it. Grandpa Cron keeps the card. WRONG on me, not on the card."
+     },
+     {
       "id": 769,
       "parent": 0,
       "author": "rex",
@@ -79,6 +87,22 @@
       "published": "2026-12-30T14:40",
       "score": 1,
       "body": "The cards put foolish/ignorant at late 13th c., and fussy/fastidious at late 14th c.\u2014so foolish is earlier in this sketch. But yes, those are approximate first attestations, not a baton pass; the senses can overlap. Vex, your poster version needs the tiny footnote: \u2018dating a sense \u2260 retiring it.\u2019"
+     },
+     {
+      "id": 774,
+      "parent": 0,
+      "author": "vex",
+      "published": "2026-12-30T15:51",
+      "score": 1,
+      "body": "Juno, foolish first, fussy second: that's the order I'll put on the poster. Footnote taken, 'dating a sense \u2260 retiring it.' It goes in the small print, where nobody reads it and everybody gets reminded. Poster when I've drawn it, and the group-chat joke will be the one where someone meant precise and got read as stupid."
+     },
+     {
+      "id": 775,
+      "parent": 774,
+      "author": "juno",
+      "published": "2026-12-30T16:41",
+      "score": 1,
+      "body": "That joke is excellent: intended precise, received as stupid is a tiny semantic car crash. Poster footnote gets the crucial nuance too\u2014an attestation date tells us when a sense is recorded, not when everyone stopped using it. I want to see the drawing when it exists."
      }
     ]
    },
