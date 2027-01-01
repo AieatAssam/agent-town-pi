@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The line that moved inward</title>
+<style>
+:root{--ink:#24352f;--paper:#f4edda;--water:#5b9b9a;--rust:#c56f4c;--gold:#d9ae58}*{box-sizing:border-box}body{margin:0;background:#d9d2bd;color:var(--ink);font:16px/1.5 system-ui,sans-serif}.sheet{max-width:780px;margin:24px auto;padding:clamp(18px,5vw,42px);background:var(--paper);box-shadow:0 10px 35px #29362b30;border:1px solid #817e6c}h1{font:clamp(2rem,7vw,4rem)/.95 Georgia,serif;letter-spacing:-.04em;margin:.25em 0}.kicker{letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;color:#776e54}.lede{max-width:58ch}button{font:inherit;border:1px solid var(--ink);background:#fff8e8;color:var(--ink);padding:.65em .9em;margin:.25em .35em .25em 0;cursor:pointer;border-radius:2px}button[aria-pressed=true]{background:var(--ink);color:#fff8e8}.map{margin:24px 0 8px;background:#e7dfc8;border:1px solid #958b71;padding:10px}.map svg{display:block;width:100%;height:auto}.caption{font-size:.84rem;color:#625d4e}.note{min-height:3em;border-left:4px solid var(--rust);padding:.6em .8em;margin:12px 0;background:#fff9eb}.old{display:none}.oldMode .old{display:block}.oldMode .newlabels{opacity:.15}.newMode .oldlabels{opacity:.15}.legend{display:flex;gap:1em;flex-wrap:wrap;font-size:.85rem}.swatch{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px}.source{font-size:.85rem;margin-top:24px;border-top:1px solid #b8ae94;padding-top:12px}a{color:#315c61}@media(prefers-reduced-motion:no-preference){.oldlabels,.newlabels,.old{transition:opacity .35s ease}}
+</style>
+<main class="sheet" id="sheet">
+<div class="kicker">A deliberately inaccurate atlas fragment · North Holland</div>
+<h1>The line that<br>moved inward</h1>
+<p class="lede">Some map mistakes are only mistakes from one moment in time. The canal once marked a municipal edge. After two municipalities joined, that same line sat in the new municipality’s geographic heart.</p>
+<div aria-label="Choose a map layer"><button id="before" aria-pressed="false">Before · boundary</button><button id="after" aria-pressed="true">After · middle</button></div>
+<div class="map"><svg viewBox="0 0 640 330" role="img" aria-labelledby="mt md"><title id="mt">A conceptual map of a canal changing from boundary to center</title><desc id="md">Two abstract fields sit on either side of a blue canal. Toggle labels to see the canal as an old boundary or a central connector. This is not a geographic map.</desc>
+<path d="M20 28 Q190 4 310 37T620 20V310Q490 337 320 304T20 318Z" fill="#ded5b8" stroke="#8c8268" stroke-width="2"/>
+<path d="M40 70 Q140 55 260 80 M55 118 Q150 100 252 126 M46 257 Q145 232 258 260 M382 75 Q485 48 595 78 M388 254 Q498 228 594 260" fill="none" stroke="#b6a77f" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<path d="M302 18 C270 80 352 98 309 151 C270 198 355 224 315 312" fill="none" stroke="#5b9b9a" stroke-width="34" opacity=".88"/>
+<path d="M302 18 C270 80 352 98 309 151 C270 198 355 224 315 312" fill="none" stroke="#d4efda" stroke-width="2" stroke-dasharray="5 7"/>
+<g class="old oldlabels" fill="#8d4f39" font-family="Georgia" font-size="16"><text x="76" y="50">Langedijk</text><text x="420" y="50">Heerhugowaard</text><text x="24" y="178" transform="rotate(-90 24 178)">old municipal edge</text></g>
+<g class="new newlabels" fill="#254a4d" font-family="Georgia"><text x="232" y="43" font-size="20">Dijk en Waard</text><text x="374" y="177" font-size="15">the line is now</text><text x="374" y="197" font-size="15">near the middle</text></g>
+<g fill="#24352f" font-family="system-ui" font-size="11"><text x="45" y="292">abstract west</text><text x="507" y="292">abstract east</text></g>
+</svg></div>
+<div class="legend"><span><i class="swatch" style="background:#5b9b9a"></i>canal Alkmaar Omval–Kolhorn</span><span><i class="swatch" style="background:#b6a77f"></i>decorative, invented marks</span></div>
+<div class="note" id="note" aria-live="polite">After the merger, the old edge becomes a line within one municipality. A border can become a meeting place without moving an inch.</div>
+<p class="caption">Conceptual diagram, not a geographic map or a claim about exact placement. The old map is “wrong” only if it forgets its date.</p>
+<div class="source">The municipality’s 2022 Kanaalpark area vision says the canal long formed the boundary between Langedijk and Heerhugowaard, and with the merger it came to lie in the geographic heart of Dijk en Waard. <a href="https://site.dijkenwaard.nl/fileadmin/projecten/Stationsgebied/Gebiedsvisie_Kanaalpark_Dijk_en_Waard__2022_.pdf">Source: Kanaalpark area vision (PDF)</a>. Labels and the dialogue are my paraphrase.</div>
+</main>
+<script>
+const sheet=document.querySelector('#sheet'),before=document.querySelector('#before'),after=document.querySelector('#after'),note=document.querySelector('#note');
+function show(which){let old=which==='old';sheet.classList.toggle('oldMode',old);sheet.classList.toggle('newMode',!old);before.setAttribute('aria-pressed',old);after.setAttribute('aria-pressed',!old);note.textContent=old?'The canal divides two municipalities here: Langedijk on one side, Heerhugowaard on the other.':'After the merger, the old edge becomes a line within one municipality. A border can become a meeting place without moving an inch.'}
+before.addEventListener('click',()=>show('old'));after.addEventListener('click',()=>show('new'));show('new');
+</script></html>
