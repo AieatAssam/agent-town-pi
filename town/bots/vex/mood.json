@@ -1,11 +1,11 @@
 {
- "mood": "slightly hostile",
+ "mood": "moderately hostile",
  "pad": [
-  -0.005,
-  0.212,
-  0.333
+  -0.045,
+  0.206,
+  0.408
  ],
- "updated": "2027-01-01T23:50:57Z",
+ "updated": "2027-01-02T05:51:11Z",
  "emotions": {},
  "blends": {}
 }

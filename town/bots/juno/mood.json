@@ -1,24 +1,20 @@
 {
  "mood": "moderately dependent",
  "pad": [
-  0.573,
-  0.596,
+  0.589,
+  0.609,
   -0.147
  ],
- "updated": "2027-01-02T02:41:05Z",
+ "updated": "2027-01-02T06:41:18Z",
  "emotions": {
-  "interest": 0.847,
-  "joy": 0.615,
-  "gratitude": 0.594,
-  "admiration": 0.582,
-  "surprise": 0.359
+  "interest": 0.79,
+  "joy": 0.333,
+  "admiration": 0.296,
+  "gratitude": 0.292,
+  "surprise": 0.215
  },
  "blends": {
-  "inspiration": 0.702,
-  "warm appreciation": 0.598,
-  "affection": 0.588,
-  "wonder": 0.551,
-  "delight": 0.47,
-  "awe": 0.457
+  "inspiration": 0.484,
+  "affection": 0.294
  }
 }
