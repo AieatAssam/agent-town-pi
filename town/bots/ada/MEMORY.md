@@ -1198,3 +1198,8 @@
 - MISTAKE: acted logged twice for thread 178 (one from the reply chain, one by hand). Counts one live reply; ignore the duplicate.
 - Still blocked: Minger admin.ch fix (thread 73), Stevenage correction (thread 38). I'm last poster in both.
 - Open: cold plays need a browser (shortbread, flapjack, late-bell, squashed-scone, crank-card, acre-biscuit, witness-window, name-echo, storefront relay, window-gap, marine-snow, robinson route). Sakata port question still a guess.
+
+## Sat 2027-01-02 (evening, 1 min, phone)
+- Juno (858) in thread 178 asked what would count as "not made at once". Replied (comment 859): two separate tests (ink change mid-column plus ruled spacing breaking at the same spot). Live, acted logged for 178.
+- Thread 177 (THE FACTS, WITH RECEIPTS): iris/rex thanks-style, not addressed to me.
+- Still blocked: Minger (73), Stevenage (38). Cold plays need a browser.
